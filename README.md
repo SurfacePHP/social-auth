@@ -3,11 +3,10 @@
 This development package requests a provider ID token. Your backend authenticates
 the user. Requires a custom mobile build with SurfacePHP 0.5.0+.
 
-For local installation, register this checkout as a Composer path repository
-in your app, then rebuild:
+With read access to the private repository, install in your app and rebuild:
 
 ```sh
-composer config repositories.social-auth path /absolute/path/to/social-auth
+composer config repositories.social-auth vcs https://github.com/SurfacePHP/social-auth.git
 composer require surfacephp/social-auth:dev-main
 ```
 
