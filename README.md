@@ -1,13 +1,22 @@
-# SurfacePHP Social Auth
+<p align="center">
+  <a href="https://github.com/SurfacePHP/surface"><img src="docs/banner.svg" alt="SurfacePHP Social Auth" width="100%"></a>
+</p>
 
-This development package requests a provider ID token. Your backend authenticates
+<p align="center"><strong>Google sign-in on Android and Sign in with Apple on iOS for SurfacePHP</strong></p>
+
+<p align="center">
+  <a href="https://packagist.org/packages/surfacephp/social-auth"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/social-auth?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center"><a href="LICENSE">MIT</a> · <a href="https://opencollective.com/surfacephp">Sponsor SurfacePHP</a></p>
+
+This plugin requests a provider ID token. Your backend authenticates
 the user. Requires a custom mobile build with SurfacePHP 0.5.0+.
 
-With read access to the private repository, install in your app and rebuild:
+Install in your app and rebuild:
 
 ```sh
-composer config repositories.social-auth vcs https://github.com/SurfacePHP/social-auth.git
-composer require surfacephp/social-auth:dev-main
+composer require surfacephp/social-auth
 ```
 
 * **Android:** register your package and signing certificate with Google.
