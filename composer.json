@@ -8,6 +8,7 @@
     "extra": {
         "surfacephp": {
             "plugin": "social_auth",
+            "desktopSettings": ["origin", "ca"],
             "android": {
                 "class": "dev.surfacephp.plugins.socialauth.SocialAuth",
                 "sources": "android",
